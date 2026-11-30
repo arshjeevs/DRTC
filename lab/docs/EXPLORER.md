@@ -38,7 +38,7 @@ and **Baseline: sorting** (`sort_one_baseline`).
 - Finding 3: every policy wins success back; GR00T N1.7 0 → 8 of 10, significant after Holm over all 12 tests.
 - Finding 4: jerk 52 → 16 with the stack, 3.0-5.6× per policy, success 26/40 → 30/40.
 - Finding 5: the limit: GR00T's chunk (0.53 s) is shorter than its round trip (0.86-0.97 s), so it stands still 65% of
-  the time even without faults (the report's Figure 11.1).
+  the time even without faults (the report's chunk-against-round-trip figure in the Discussion).
 
 Each finding has "▶" links to watch the trials behind it. The cards at the top switch to one evaluation in full:
 

@@ -131,7 +131,7 @@ def describe_condition(exp: dict) -> dict:
 # --- the key findings (the Results window's first view): the report's main claims, from the same raw trials ----------
 
 E4 = "cubebox_v1_drtc_v2"
-# executed actions per chunk at 30 Hz (the report's Table 2.1 and Figure 11.1)
+# executed actions per chunk at 30 Hz (the report's Table 2.1 and its chunk-against-round-trip figure, fig:whendrtc)
 CHUNK_ACTIONS = {"act": 100, "smolvla": 50, "pi05": 50, "diffusion": 24, "groot": 16, "grootn17": 16}
 BASELINES = ("sort_one_baseline", "cubebox_v1_baseline")
 
@@ -143,7 +143,7 @@ def _median(xs):
 
 def reply_times(names=BASELINES) -> dict[str, float]:
     """Median reply turnaround (s) per policy over the robot baselines, from the client's 'turnaround N ms' lines in
-    every trial's rollout.log (as the report's Figure 11.1)."""
+    every trial's rollout.log (as the report's chunk-against-round-trip figure, fig:whendrtc)."""
     import re
 
     ms: dict[str, list[float]] = {}
